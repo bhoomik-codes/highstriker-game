@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HighStriker</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="confetti-overlay"></div>
+    <main class="game-container">
+      <div id="congrats-modal" class="hidden">
+        <h2>🎉 10 Points Reached! 🎉</h2>
+        <p>You did it in <span id="modal-attempts">X</span> attempts.</p>
+        <button id="close-modal">Keep Playing</button>
+      </div>
+
+      <div class="scoreboard">
+        <div class="score-col">
+          <div>Score: <span id="score-display">0</span>/10</div>
+          <div>Attempts: <span id="attempts-display">0</span></div>
+        </div>
+        <div class="score-col stats">
+          <div>Best Run: <span id="best-display" class="gold-text">-</span></div>
+          <div>Streak: <span id="streak-display">0</span></div>
+        </div>
+        <button id="clear-btn">Reset Save</button>
+      </div>
+
+      <div class="tower-container">
+        <div class="bell" id="bell">
+          <div class="bell-top"></div>
+          <div class="bell-ringer"></div>
+        </div>
+        
+        <div class="mid-section">
+          <!-- The Timing Minigame UI -->
+          <div class="power-meter-container">
+            <div class="power-meter-target"></div>
+            <div class="power-meter-fill" id="power-meter-fill"></div>
+          </div>
+          
+          <div class="track-wrapper">
+            <div class="track" id="track-element"></div>
+            <div class="puck" id="puck"></div>
+          </div>
+        </div>
+        
+        <div class="lever-platform">
+          <div class="lever" id="lever"></div>
+          <button id="strike-btn" class="strike-btn">H I T !</button>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
